@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const line =
-  "Every dollar an AI agent makes still lands in a bank account with a human's name on it — agents do the work, humans keep the pay.";
+  "By the end of 2027, every dollar an AI agent makes will still land in a bank account with a human's name on it — agents do the work, humans keep the pay.";
 
 const outPath = process.env.ENTRY_PATH ?? "/output/entry.txt";
 if ([...line].length > 280) {
